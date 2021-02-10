@@ -12,12 +12,20 @@ Provides information about extension
 | Name | Description |
 |------|-------------|
 |[getDescription](#extensioninfointerfacegetdescription)|Gets extension description|
+|[getFiles](#extensioninfointerfacegetfiles)|Gets Filesystem to current instance of extension|
 |[getLicense](#extensioninfointerfacegetlicense)|Get SPDX license name or "proprietary" for commercial|
+|[getLinkedObject](#extensioninfointerfacegetlinkedobject)|Gets linked object|
+|[getLinks](#extensioninfointerfacegetlinks)|Gets links to external resources|
 |[getName](#extensioninfointerfacegetname)|Gets extension name|
 |[getPath](#extensioninfointerfacegetpath)|Gets path where this extension is located|
 |[getReleaseDate](#extensioninfointerfacegetreleasedate)|Gets release date|
+|[getRequiredPackages](#extensioninfointerfacegetrequiredpackages)|Gets required packages|
+|[getState](#extensioninfointerfacegetstate)|State of the extension|
+|[getSuggestedPackages](#extensioninfointerfacegetsuggestedpackages)|Gets suggested packages|
+|[getTeamMembers](#extensioninfointerfacegetteammembers)|Gets team members of this extension|
 |[getType](#extensioninfointerfacegettype)|Gets extension type|
 |[getVersion](#extensioninfointerfacegetversion)|Gets license version|
+|[getWhatFor](#extensioninfointerfacegetwhatfor)|Gets name of CMS or anything other that this extension is made for|
 
 
 
@@ -48,6 +56,32 @@ Gets extension description
 <hr />
 
 
+### ExtensionInfoInterface::getFiles
+
+**Description**
+
+```php
+public getFiles (void)
+```
+
+Gets Filesystem to current instance of extension
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`\Filesystem|null`
+
+
+
+
+<hr />
+
+
 ### ExtensionInfoInterface::getLicense
 
 **Description**
@@ -67,6 +101,58 @@ Get SPDX license name or "proprietary" for commercial
 **Return Values**
 
 `string[]`
+
+
+
+
+<hr />
+
+
+### ExtensionInfoInterface::getLinkedObject
+
+**Description**
+
+```php
+public getLinkedObject (void)
+```
+
+Gets linked object
+
+Tip: when implementing this method also define return type in phpdoc
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`object|null`
+
+
+
+
+<hr />
+
+
+### ExtensionInfoInterface::getLinks
+
+**Description**
+
+```php
+public getLinks (void)
+```
+
+Gets links to external resources
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`\LinkInterface[]`
 
 
 
@@ -152,6 +238,110 @@ Gets release date
 <hr />
 
 
+### ExtensionInfoInterface::getRequiredPackages
+
+**Description**
+
+```php
+public getRequiredPackages (void)
+```
+
+Gets required packages
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`iterable|\RelatedPackageInterface[]`
+
+
+
+
+<hr />
+
+
+### ExtensionInfoInterface::getState
+
+**Description**
+
+```php
+public getState (void)
+```
+
+State of the extension
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`\ExtensionState`
+
+
+
+
+<hr />
+
+
+### ExtensionInfoInterface::getSuggestedPackages
+
+**Description**
+
+```php
+public getSuggestedPackages (void)
+```
+
+Gets suggested packages
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`iterable|\RelatedPackageInterface[]`
+
+
+
+
+<hr />
+
+
+### ExtensionInfoInterface::getTeamMembers
+
+**Description**
+
+```php
+public getTeamMembers (void)
+```
+
+Gets team members of this extension
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`\MemberInterface[]`
+
+
+
+
+<hr />
+
+
 ### ExtensionInfoInterface::getType
 
 **Description**
@@ -170,7 +360,7 @@ Gets extension type
 
 **Return Values**
 
-`string`
+`\ExtensionType`
 
 
 
@@ -187,6 +377,32 @@ public getVersion (void)
 ```
 
 Gets license version
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`string`
+
+
+
+
+<hr />
+
+
+### ExtensionInfoInterface::getWhatFor
+
+**Description**
+
+```php
+public getWhatFor (void)
+```
+
+Gets name of CMS or anything other that this extension is made for
 
 
 
