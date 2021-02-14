@@ -15,7 +15,6 @@
 * [Enum\ScreenshotType](ScreenshotType)
 * [ExtensionInfoFactoryInterface](ExtensionInfoFactoryInterface.md)
 * [ExtensionInfoInterface](ExtensionInfoInterface.md)
-* [Factory\FromArrayInterface](FromArrayInterface)
 * [Factory\FromComposerPackageFactoryInterface](FromComposerPackageFactoryInterface)
 * [Factory\FromPathFactoryInterface](FromPathFactoryInterface)
 * [Features\SupportReplacementsPackages](SupportReplacementsPackages)
