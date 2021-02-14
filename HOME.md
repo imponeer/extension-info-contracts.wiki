@@ -13,6 +13,7 @@
 * [Enum\LinkType](LinkType)
 * [Enum\MemberRole](MemberRole)
 * [Enum\ScreenshotType](ScreenshotType)
+* [ExtensionInfoFactoryInterface](ExtensionInfoFactoryInterface.md)
 * [ExtensionInfoInterface](ExtensionInfoInterface.md)
 * [Factory\FromArrayInterface](FromArrayInterface)
 * [Factory\FromComposerPackageFactoryInterface](FromComposerPackageFactoryInterface)
