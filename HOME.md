@@ -13,6 +13,7 @@
 * [Enum\LinkType](LinkType)
 * [Enum\MemberRole](MemberRole)
 * [Enum\ScreenshotType](ScreenshotType)
+* [Exceptions\UnsupportedExtensionException](UnsupportedExtensionException)
 * [ExtensionInfoFactoryInterface](ExtensionInfoFactoryInterface.md)
 * [ExtensionInfoInterface](ExtensionInfoInterface.md)
 * [Factory\FromComposerPackageFactoryInterface](FromComposerPackageFactoryInterface)

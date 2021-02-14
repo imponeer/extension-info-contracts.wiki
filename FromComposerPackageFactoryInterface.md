@@ -12,6 +12,7 @@ Interface for factory that supports creating extension info from Composer packag
 | Name | Description |
 |------|-------------|
 |[createFromComposerPackage](#fromcomposerpackagefactoryinterfacecreatefromcomposerpackage)|Creates from composer package instance|
+|[supportsPackage](#fromcomposerpackagefactoryinterfacesupportspackage)|Checks if info factory supports such package|
 
 
 
@@ -36,6 +37,39 @@ Creates from composer package instance
 **Return Values**
 
 `\ExtensionInfoInterface`
+
+
+
+
+**Throws Exceptions**
+
+
+`\UnsupportedExtensionException`
+
+
+<hr />
+
+
+### FromComposerPackageFactoryInterface::supportsPackage
+
+**Description**
+
+```php
+public supportsPackage (\Package $package)
+```
+
+Checks if info factory supports such package
+
+
+
+**Parameters**
+
+* `(\Package) $package`
+: Composer package to be checked if is supported
+
+**Return Values**
+
+`bool`
 
 
 

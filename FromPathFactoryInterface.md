@@ -12,6 +12,7 @@ Interface for factory that supports creating extension info from path data
 | Name | Description |
 |------|-------------|
 |[createFromPath](#frompathfactoryinterfacecreatefrompath)|Creates from path|
+|[supportsPath](#frompathfactoryinterfacesupportspath)|Checks if info factory supports such path|
 
 
 
@@ -35,6 +36,39 @@ Creates from path
 **Return Values**
 
 `\ExtensionInfoInterface`
+
+
+
+
+**Throws Exceptions**
+
+
+`\UnsupportedExtensionException`
+
+
+<hr />
+
+
+### FromPathFactoryInterface::supportsPath
+
+**Description**
+
+```php
+public supportsPath (string $path)
+```
+
+Checks if info factory supports such path
+
+
+
+**Parameters**
+
+* `(string) $path`
+: Path to check if this info reader supports such path
+
+**Return Values**
+
+`bool`
 
 
 
