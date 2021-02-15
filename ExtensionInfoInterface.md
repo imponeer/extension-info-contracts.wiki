@@ -14,7 +14,6 @@ Provides information about extension
 |[getDescription](#extensioninfointerfacegetdescription)|Gets extension description|
 |[getFiles](#extensioninfointerfacegetfiles)|Gets Filesystem to current instance of extension|
 |[getLicense](#extensioninfointerfacegetlicense)|Get SPDX license name or "proprietary" for commercial|
-|[getLinkedObject](#extensioninfointerfacegetlinkedobject)|Gets linked object|
 |[getLinks](#extensioninfointerfacegetlinks)|Gets links to external resources|
 |[getName](#extensioninfointerfacegetname)|Gets extension name|
 |[getPath](#extensioninfointerfacegetpath)|Gets path where this extension is located|
@@ -101,32 +100,6 @@ Get SPDX license name or "proprietary" for commercial
 **Return Values**
 
 `string[]`
-
-
-
-
-<hr />
-
-
-### ExtensionInfoInterface::getLinkedObject
-
-**Description**
-
-```php
-public getLinkedObject (void)
-```
-
-Gets linked object
-
-Tip: when implementing this method also define return type in phpdoc
-
-**Parameters**
-
-`This function has no parameters.`
-
-**Return Values**
-
-`object|null`
 
 
 
