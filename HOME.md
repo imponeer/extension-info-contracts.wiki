@@ -2,11 +2,15 @@
 # Imponeer\Contracts\ExtensionInfo\
 
 * [Elements\BlockInterface](BlockInterface)
+* [Elements\DirectLinkInterface](DirectLinkInterface)
 * [Elements\HookInterface](HookInterface)
 * [Elements\IconInterface](IconInterface)
+* [Elements\InlineLinkInterface](InlineLinkInterface)
 * [Elements\LinkInterface](LinkInterface)
 * [Elements\MemberInterface](MemberInterface)
+* [Elements\MenuItemInterface](MenuItemInterface)
 * [Elements\RelatedPackageInterface](RelatedPackageInterface)
+* [Elements\RouteLinkInterface](RouteLinkInterface)
 * [Elements\ScreenshotInterface](ScreenshotInterface)
 * [Elements\TemplateInterface](TemplateInterface)
 * [Elements\UserConfigItemInterface](UserConfigItemInterface)
@@ -26,6 +30,7 @@
 * [Features\SupportsConflictedPackages](SupportsConflictedPackages)
 * [Features\SupportsHooksInterface](SupportsHooksInterface)
 * [Features\SupportsIconsInterface](SupportsIconsInterface)
+* [Features\SupportsMenuItemsInterface](SupportsMenuItemsInterface)
 * [Features\SupportsScreenshotsInterface](SupportsScreenshotsInterface)
 * [Features\SupportsTemplatesInterface](SupportsTemplatesInterface)
 * [Features\SupportsUserConfigItemsInterface](SupportsUserConfigItemsInterface)
