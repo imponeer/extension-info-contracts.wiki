@@ -2,6 +2,7 @@
 # Imponeer\Contracts\ExtensionInfo\
 
 * [Elements\BlockInterface](BlockInterface)
+* [Elements\CommentPlaceInterface](CommentPlaceInterface)
 * [Elements\DirectLinkInterface](DirectLinkInterface)
 * [Elements\HookInterface](HookInterface)
 * [Elements\IconInterface](IconInterface)
@@ -29,6 +30,7 @@
 * [Features\SupportReplacementsPackages](SupportReplacementsPackages)
 * [Features\SupportsAssetsInterface](SupportsAssetsInterface)
 * [Features\SupportsBlocksInterface](SupportsBlocksInterface)
+* [Features\SupportsCommentsInterface](SupportsCommentsInterface)
 * [Features\SupportsConflictedPackages](SupportsConflictedPackages)
 * [Features\SupportsHooksInterface](SupportsHooksInterface)
 * [Features\SupportsIconsInterface](SupportsIconsInterface)
