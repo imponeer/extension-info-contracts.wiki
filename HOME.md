@@ -3,6 +3,7 @@
 
 * [Elements\BlockInterface](BlockInterface)
 * [Elements\CommentPlaceInterface](CommentPlaceInterface)
+* [Elements\CronJobInterface](CronJobInterface)
 * [Elements\DirectLinkInterface](DirectLinkInterface)
 * [Elements\HookInterface](HookInterface)
 * [Elements\IconInterface](IconInterface)
@@ -33,6 +34,7 @@
 * [Features\SupportsBlocksInterface](SupportsBlocksInterface)
 * [Features\SupportsCommentsInterface](SupportsCommentsInterface)
 * [Features\SupportsConflictedPackages](SupportsConflictedPackages)
+* [Features\SupportsCronJobsInterface](SupportsCronJobsInterface)
 * [Features\SupportsHooksInterface](SupportsHooksInterface)
 * [Features\SupportsIconsInterface](SupportsIconsInterface)
 * [Features\SupportsMenuItemsInterface](SupportsMenuItemsInterface)
