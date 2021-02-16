@@ -35,5 +35,6 @@
 * [Features\SupportsMenuItemsInterface](SupportsMenuItemsInterface)
 * [Features\SupportsNotificationsInterface](SupportsNotificationsInterface)
 * [Features\SupportsScreenshotsInterface](SupportsScreenshotsInterface)
+* [Features\SupportsSearchInterface](SupportsSearchInterface)
 * [Features\SupportsTemplatesInterface](SupportsTemplatesInterface)
 * [Features\SupportsUserConfigItemsInterface](SupportsUserConfigItemsInterface)
