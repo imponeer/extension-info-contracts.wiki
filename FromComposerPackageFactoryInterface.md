@@ -12,6 +12,7 @@ Interface for factory that supports creating extension info from Composer packag
 | Name | Description |
 |------|-------------|
 |[createFromComposerPackage](#fromcomposerpackagefactoryinterfacecreatefromcomposerpackage)|Creates from composer package instance|
+|[getSupportedPackageTypes](#fromcomposerpackagefactoryinterfacegetsupportedpackagetypes)|Gets supported composer package types|
 |[supportsPackage](#fromcomposerpackagefactoryinterfacesupportspackage)|Checks if info factory supports such package|
 
 
@@ -45,6 +46,32 @@ Creates from composer package instance
 
 
 `\UnsupportedExtensionException`
+
+
+<hr />
+
+
+### FromComposerPackageFactoryInterface::getSupportedPackageTypes
+
+**Description**
+
+```php
+public getSupportedPackageTypes (void)
+```
+
+Gets supported composer package types
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`string[]`
+
+
 
 
 <hr />
