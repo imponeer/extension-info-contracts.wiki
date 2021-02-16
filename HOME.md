@@ -1,6 +1,7 @@
 ##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
 # Imponeer\Contracts\ExtensionInfo\
 
+* [Elements\BlockInterface](BlockInterface)
 * [Elements\HookInterface](HookInterface)
 * [Elements\IconInterface](IconInterface)
 * [Elements\LinkInterface](LinkInterface)
@@ -20,6 +21,7 @@
 * [Factory\FromPathFactoryInterface](FromPathFactoryInterface)
 * [Features\SupportReplacementsPackages](SupportReplacementsPackages)
 * [Features\SupportsAssetsInterface](SupportsAssetsInterface)
+* [Features\SupportsBlocksInterface](SupportsBlocksInterface)
 * [Features\SupportsConflictedPackages](SupportsConflictedPackages)
 * [Features\SupportsHooksInterface](SupportsHooksInterface)
 * [Features\SupportsIconsInterface](SupportsIconsInterface)
