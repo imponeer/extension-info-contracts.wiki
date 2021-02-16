@@ -11,7 +11,7 @@ Use this interface when package can have screenshots
 
 | Name | Description |
 |------|-------------|
-|[getScreenshots](#supportsscreenshotsinterfacegetscreenshots)||
+|[getScreenshots](#supportsscreenshotsinterfacegetscreenshots)|Gets screenshots|
 
 
 
@@ -21,10 +21,10 @@ Use this interface when package can have screenshots
 **Description**
 
 ```php
- getScreenshots (void)
+public getScreenshots (void)
 ```
 
-
+Gets screenshots
 
 
 
@@ -34,7 +34,9 @@ Use this interface when package can have screenshots
 
 **Return Values**
 
-`void`
+`\ScreenshotInterface[]`
+
+
 
 
 <hr />

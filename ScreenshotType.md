@@ -22,7 +22,10 @@ MyCLabs\Enum\Enum
 |__callStatic|Returns a value when called statically like so: MyEnum::SOME_VALUE() given SOME_VALUE is a class constant|
 |__construct|Creates a new value of some type|
 | [__toString](https://secure.php.net/manual/en/myclabs\enum\enum.__tostring.php) | - |
+| [__wakeup](https://secure.php.net/manual/en/myclabs\enum\enum.__wakeup.php) | - |
+|assertValidValue|Asserts valid enum value|
 |equals|Determines if Enum should be considered equal with the variable passed as a parameter.|
+| [from](https://secure.php.net/manual/en/myclabs\enum\enum.from.php) | - |
 |getKey|Returns the enum key (i.e. the constant name).|
 | [getValue](https://secure.php.net/manual/en/myclabs\enum\enum.getvalue.php) | - |
 |isValid|Check if is valid enum value|
