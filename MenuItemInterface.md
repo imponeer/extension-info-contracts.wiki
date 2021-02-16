@@ -11,11 +11,39 @@ Defines menu item
 
 | Name | Description |
 |------|-------------|
+|[getAreaType](#menuiteminterfacegetareatype)|Gets area type|
 |[getClass](#menuiteminterfacegetclass)|Returns menu classes for this item|
 |[getLink](#menuiteminterfacegetlink)|Gets link for menu item|
 |[getTitle](#menuiteminterfacegettitle)|Gets menu item title|
+|[needsRoles](#menuiteminterfaceneedsroles)|If any, menu item will require user to have specific roles to be able to shown|
 
 
+
+
+### MenuItemInterface::getAreaType
+
+**Description**
+
+```php
+public getAreaType (void)
+```
+
+Gets area type
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`\AreaType`
+
+
+
+
+<hr />
 
 
 ### MenuItemInterface::getClass
@@ -89,6 +117,32 @@ Gets menu item title
 **Return Values**
 
 `string`
+
+
+
+
+<hr />
+
+
+### MenuItemInterface::needsRoles
+
+**Description**
+
+```php
+public needsRoles (void)
+```
+
+If any, menu item will require user to have specific roles to be able to shown
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`string[]`
 
 
 

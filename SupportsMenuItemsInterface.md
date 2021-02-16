@@ -34,7 +34,7 @@ Gets menu items
 
 **Return Values**
 
-`iterable|\InlineLinkInterface[]`
+`iterable|\MenuItemInterface[]`
 
 
 

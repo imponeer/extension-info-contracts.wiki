@@ -17,6 +17,7 @@
 * [Elements\ScreenshotInterface](ScreenshotInterface)
 * [Elements\TemplateInterface](TemplateInterface)
 * [Elements\UserConfigItemInterface](UserConfigItemInterface)
+* [Enum\AreaType](AreaType)
 * [Enum\ExtensionState](ExtensionState)
 * [Enum\ExtensionType](ExtensionType)
 * [Enum\LinkType](LinkType)
