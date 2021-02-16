@@ -9,6 +9,7 @@
 * [Elements\RelatedPackageInterface](RelatedPackageInterface)
 * [Elements\ScreenshotInterface](ScreenshotInterface)
 * [Elements\TemplateInterface](TemplateInterface)
+* [Elements\UserConfigItemInterface](UserConfigItemInterface)
 * [Enum\ExtensionState](ExtensionState)
 * [Enum\ExtensionType](ExtensionType)
 * [Enum\LinkType](LinkType)
@@ -27,3 +28,4 @@
 * [Features\SupportsIconsInterface](SupportsIconsInterface)
 * [Features\SupportsScreenshotsInterface](SupportsScreenshotsInterface)
 * [Features\SupportsTemplatesInterface](SupportsTemplatesInterface)
+* [Features\SupportsUserConfigItemsInterface](SupportsUserConfigItemsInterface)
