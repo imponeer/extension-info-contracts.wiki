@@ -4,7 +4,7 @@
 Exception that is thrown when factory doesn't supports such exception but asked to create one
 
 ## Implements:
-Stringable, Throwable
+Throwable, Stringable
 
 ## Extend:
 
