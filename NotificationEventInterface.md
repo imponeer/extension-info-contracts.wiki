@@ -1,5 +1,4 @@
-##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Contracts\ExtensionInfo\Elements\NotificationEventInterface
+##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!# Imponeer\Contracts\ExtensionInfo\Elements\NotificationEventInterface
 
 Describes event that triggers notification
 

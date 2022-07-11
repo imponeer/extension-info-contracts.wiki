@@ -1,5 +1,4 @@
-##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Contracts\ExtensionInfo\Enum\ScreenshotType
+##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!# Imponeer\Contracts\ExtensionInfo\Enum\ScreenshotType
 
 Defines screenshot type
 

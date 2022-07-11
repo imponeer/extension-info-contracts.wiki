@@ -1,5 +1,4 @@
-##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Contracts\ExtensionInfo\Features\SupportsNotificationsInterface
+##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!# Imponeer\Contracts\ExtensionInfo\Features\SupportsNotificationsInterface
 
 If extension supports/provides some notifications, this interface will help to describe such functionality
 

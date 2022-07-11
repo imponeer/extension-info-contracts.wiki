@@ -1,5 +1,4 @@
-##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Contracts\ExtensionInfo\Features\SupportsTemplatesInterface
+##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!# Imponeer\Contracts\ExtensionInfo\Features\SupportsTemplatesInterface
 
 If extension supports templates this should return list of them
 
