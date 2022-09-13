@@ -11,8 +11,7 @@ classes descriptions
 
 | Name | Description |
 |------|-------------|
-|[getEntitiesClasses](#supportsentitiesclassesinterfacegetentitiesclasses)|If tables are automatically created from entities classes or models, this method should return reference to such
-classes descriptions|
+|[getEntitiesClasses](#supportsentitiesclassesinterfacegetentitiesclasses)|If tables are automatically created from entities classes or models, this method should return reference to such classes descriptions|
 
 
 
@@ -25,8 +24,7 @@ classes descriptions|
 public getEntitiesClasses (void)
 ```
 
-If tables are automatically created from entities classes or models, this method should return reference to such
-classes descriptions
+If tables are automatically created from entities classes or models, this method should return reference to such classes descriptions
 
 
 
